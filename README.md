@@ -22,12 +22,11 @@ Compared Random Forest, Logistic Regression, and SVM on 3,200 samples.
 
 ---
 
-### Sentiment Analysis with LSTM
-Trained a lightweight LSTM on 1.6 million tweets from the Sentiment140 dataset.
-Got to ~88% validation accuracy while keeping it small enough to actually deploy.
-The fun part was figuring out how much regularization was too much.
+### EmoBERT — Emotion-Aware Social Media Analyzer
 
-[→ See the project](https://github.com/saanvi4996/Sentiment-Analysis-LSTM)
+Built and deployed a BERT-based emotion detection app that analyzes social media text and predicts emotions such as joy, sadness, anger, fear, love, and surprise. Fine-tuned the model on the `dair-ai/emotion` dataset and deployed it using Streamlit for real-time predictions.
+
+[→ See the project](https://github.com/saanvi4996/emoBERT)
 
 ---
 
