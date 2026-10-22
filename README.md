@@ -6,7 +6,7 @@ I'm a CS student at Manipal University Jaipur, figuring out how to use ML and da
 
 ## Techstack:
 
-Python · PyTorch · Hugging Face Transformers · LangChain · Scikit-learn · Pandas · NumPy · Streamlit · SQL · Git
+Python · PyTorch · TensorFlow · Hugging Face Transformers · LangChain · Scikit-learn · Pandas · NumPy · Streamlit · SQL · Git
 
 ---
 
