@@ -14,9 +14,9 @@ Python · TensorFlow · Scikit-learn · Pandas · NumPy · SQL · Git
 
 ### Water Quality Prediction
 I built this because water pollution data is usually just numbers nobody acts on.
-This model predicts BOD, nitrates, and oxygen levels from real water samples —
-turned out dissolved oxygen was the strongest signal.
-Compared Random Forest, Logistic Regression, and SVM on 3,200 samples.
+This model predicts 6 water pollutants from station ID and year using a
+multi-output Random Forest on 2,861 records. Best results:
+chloride (R² 0.71) and nitrate (R² 0.43). Still improving the rest.
 
 [→ See the project](https://github.com/saanvi4996/water-quality-prediction)
 
